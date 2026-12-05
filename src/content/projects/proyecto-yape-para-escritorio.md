@@ -1,5 +1,5 @@
 ---
-title: Proyecto Yape para escritorio
+title: Yape escritorio
 type: Aplicación de escritorio
 description: >-
   Construí una aplicación de escritorio tomando como referencia el
